@@ -13,3 +13,5 @@
 Checksums for each archive are listed in [CHECKSUMS.md](CHECKSUMS.md).
 
 ## What's New
+
+Release `v2.0.0` adds BIP49/BIP84 native SegWit derivation, Argon2id passphrase wrapping for AES-256-GCM encrypted output files, and resumable session checkpoints.
