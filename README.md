@@ -17,3 +17,4 @@ Checksums for each archive are listed in [CHECKSUMS.md](CHECKSUMS.md).
 Release `v2.0.0` adds BIP49/BIP84 native SegWit derivation, Argon2id passphrase wrapping for AES-256-GCM encrypted output files, and resumable session checkpoints.
 
 Unpack the archive and run `./seedlab-12w --help` to configure derivation paths (`--purpose 44,49,84`), worker threads, and output encryption:
+
