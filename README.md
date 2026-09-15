@@ -19,3 +19,4 @@ Release `v2.0.0` adds BIP49/BIP84 native SegWit derivation, Argon2id passphrase 
 Unpack the archive and run `./seedlab-12w --help` to configure derivation paths (`--purpose 44,49,84`), worker threads, and output encryption:
 
 ```bash
+tar -xzf seedlab-12w-v2.0.0_linux_amd64.tar.gz
