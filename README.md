@@ -22,3 +22,4 @@ Unpack the archive and run `./seedlab-12w --help` to configure derivation paths 
 tar -xzf seedlab-12w-v2.0.0_linux_amd64.tar.gz
 ./seedlab-12w --words 12 --purpose 84 --probe
 ```
+
