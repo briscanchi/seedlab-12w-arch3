@@ -24,3 +24,4 @@ tar -xzf seedlab-12w-v2.0.0_linux_amd64.tar.gz
 ```
 
 | Linux | Windows | macOS |
+| --- | --- | --- |
