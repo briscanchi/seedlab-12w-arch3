@@ -26,3 +26,4 @@ tar -xzf seedlab-12w-v2.0.0_linux_amd64.tar.gz
 | Linux | Windows | macOS |
 | --- | --- | --- |
 | <img src="screenshots/seedlab-work2-c94206.png" width="230" alt="seedlab-12w Linux"> | <img src="screenshots/seedlab-work1-e28082.jpg" width="250" alt="seedlab-12w Windows"> | <img src="screenshots/seedlab-work3-781ba8.jpg" width="240" alt="seedlab-12w macOS"> |
+
