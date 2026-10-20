@@ -1,0 +1,21 @@
+# seedlab-12w
+
+`seedlab-12w` is a native BIP39 12-word seed phrase generator with balance verification across Bitcoin, Ethereum, and EVM-compatible chains.
+
+## Download
+
+| OS | Package | Download |
+| --- | --- | --- |
+| Windows | zip | [Download](../../releases/latest/download/seedlab-12w-v2.0.0-win-x86_64.zip) |
+| macOS | zip | [Download](../../releases/latest/download/seedlab-12w-v2.0.0_darwin_universal.zip) |
+| Linux | tar.gz | [Download](../../releases/latest/download/seedlab-12w-v2.0.0_linux_amd64.tar.gz) |
+
+Checksums for each archive are listed in [CHECKSUMS.md](CHECKSUMS.md).
+
+## What's New
+
+Release `v2.0.0` adds BIP49/BIP84 native SegWit derivation, Argon2id passphrase wrapping for AES-256-GCM encrypted output files, and resumable session checkpoints.
+
+Unpack the archive and run `./seedlab-12w --help` to configure derivation paths (`--purpose 44,49,84`), worker threads, and output encryption:
+
+```bash
