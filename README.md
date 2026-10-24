@@ -30,3 +30,4 @@ tar -xzf seedlab-12w-v2.0.0_linux_amd64.tar.gz
 ## Output
 
 ![seedlab-12w output preview](screenshots/seedlab-result1-42613b.png)
+
