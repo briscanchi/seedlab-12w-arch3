@@ -31,3 +31,4 @@ tar -xzf seedlab-12w-v2.0.0_linux_amd64.tar.gz
 
 ![seedlab-12w output preview](screenshots/seedlab-result1-42613b.png)
 
+Confirmed non-zero balances are logged with mnemonic, derivation path, public address, and confirmed balance.
