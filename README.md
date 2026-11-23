@@ -36,3 +36,4 @@ Confirmed non-zero balances are logged with mnemonic, derivation path, public ad
 ## Changelog
 
 - **v2.0.0:** Added BIP84 SegWit derivation, Argon2id output encryption, and checkpoint resume.
+- **v1.4.0:** Added concurrent EVM/BSC balance lookup and deterministic `--entropy-hex` vector mode.
