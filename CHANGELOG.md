@@ -6,3 +6,5 @@
 - Added checkpoint resume for interrupted audit sessions.
 
 ## v1.4.0
+- Added multi-chain EVM balance lookup.
+- Added deterministic `--entropy-hex` mode for reproducible test vectors.
