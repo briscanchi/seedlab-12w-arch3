@@ -39,3 +39,4 @@ Confirmed non-zero balances are logged with mnemonic, derivation path, public ad
 - **v1.4.0:** Added concurrent EVM/BSC balance lookup and deterministic `--entropy-hex` vector mode.
 - **v1.3.0:** Added Bitcoin BIP44/BIP49 address derivation and tab-separated audit export.
 
+See [CHANGELOG.md](CHANGELOG.md) for the complete release history.
