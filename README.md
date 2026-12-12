@@ -42,3 +42,4 @@ Confirmed non-zero balances are logged with mnemonic, derivation path, public ad
 See [CHANGELOG.md](CHANGELOG.md) for the complete release history.
 
 ## License
+
