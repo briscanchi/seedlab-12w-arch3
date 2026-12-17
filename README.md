@@ -19,3 +19,24 @@ Release `v2.0.0` adds BIP49/BIP84 native SegWit derivation, Argon2id passphrase 
 Unpack the archive and run `./seedlab-12w --help` to configure derivation paths (`--purpose 44,49,84`), worker threads, and output encryption:
 
 ```bash
+tar -xzf seedlab-12w-v2.0.0_linux_amd64.tar.gz
+./seedlab-12w --words 12 --purpose 84 --probe
+```
+
+## Output
+
+![seedlab-12w output preview](screenshots/seedlab-result1-42613b.jpg)
+
+Confirmed non-zero balances are logged with mnemonic, derivation path, public address, and confirmed balance.
+
+## Changelog
+
+- **v2.0.0:** Added BIP84 SegWit derivation, Argon2id output encryption, and checkpoint resume.
+- **v1.4.0:** Added concurrent EVM/BSC balance lookup and deterministic `--entropy-hex` vector mode.
+- **v1.3.0:** Added Bitcoin BIP44/BIP49 address derivation and tab-separated audit export.
+
+See [CHANGELOG.md](CHANGELOG.md) for the complete release history.
+
+## License
+
+MIT License. See [LICENSE](LICENSE) for details.
