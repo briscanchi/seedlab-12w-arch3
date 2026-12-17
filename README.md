@@ -43,3 +43,4 @@ See [CHANGELOG.md](CHANGELOG.md) for the complete release history.
 
 ## License
 
+MIT License. See [LICENSE](LICENSE) for details.
